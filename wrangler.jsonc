@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "screen-quote",
+  "name": "ztpfbj",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-06-06",
   "compatibility_flags": ["nodejs_compat"],
