@@ -16,6 +16,7 @@ __pycache__/
 
 # JS/TS bundlers & build outputs
 .next
+.open-next
 .nuxt
 .turbo
 .vercel
